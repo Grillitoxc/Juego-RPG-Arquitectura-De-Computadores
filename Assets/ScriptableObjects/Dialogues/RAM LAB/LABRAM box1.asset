@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a40d359cc6ff047408f5c9277c039d4e, type: 3}
+  m_Name: LABRAM box1
+  m_EditorClassIdentifier: 
+  Name: 'Jugador:'
+  Icon: {fileID: -7527145504033472756, guid: a98c85110fa87224cb876c9e8aec5b3f, type: 3}
+  Greeting: "Oh, aqu\xED hay una ficha informativa\u2026 Dice:"
+  Lines:
+  - Text: "La RAM es una memoria r\xE1pida que guarda datos temporales cuando usas
+      tu computador, pero se borra cuando apagas el equipo."
+  - Text: "Dentro del PC, la RAM se organiza en filas y columnas y necesita \u201Crefrescarse\u201D
+      para no perder la informaci\xF3n mientras la usas."
+  - Text: "Las RAM actuales suelen ser DDR, lo que significa que pueden mover datos
+      dos veces por cada ciclo de reloj, haci\xE9ndolas m\xE1s r\xE1pidas."
+  - Text: "DDR4 es el tipo de RAM m\xE1s com\xFAn hoy: usa menos energ\xEDa y permite
+      m\xF3dulos m\xE1s grandes y r\xE1pidos."
+  - Text: "Cuando veas \u201CMHz\u201D en la RAM, eso indica su velocidad. M\xE1s
+      MHz, m\xE1s r\xE1pido se pueden mover los datos en la memoria."
+  - Text: "Pero la velocidad real tambi\xE9n depende de la latencia, que es el tiempo
+      que tarda la RAM en responder a una orden."
+  - Text: "Por eso, a veces una RAM con m\xE1s MHz, pero mayor latencia, puede rendir
+      igual que una con menos MHz y baja latencia."
+  - Text: "La RAM tiene un peque\xF1o chip llamado SPD que ayuda a la placa madre
+      a configurarla autom\xE1ticamente al encender el PC."
+  - Text: En servidores y estaciones de trabajo, la RAM puede traer registros especiales
+      para evitar errores y mejorar la estabilidad.
+  - Text: "DDR4 puede tener m\xF3dulos de hasta 64 GB, as\xED que puedes abrir muchos
+      programas y archivos a la vez sin problemas."
+  - Text: "Gracias a la forma en que est\xE1 construida, la RAM puede trabajar con
+      varias tareas a la vez usando \u201Cbancos\u201D internos."
+  - Text: "Al consumir menos energ\xEDa, la RAM DDR4 genera menos calor y ayuda a
+      que el computador funcione de manera eficiente."
+  - Text: "La RAM agrupa los datos en bloques para que el procesador pueda leerlos
+      r\xE1pidamente y hacer varias cosas al mismo tiempo."
+  - Text: "Recuerda: una RAM m\xE1s r\xE1pida o m\xE1s grande ayuda, pero lo importante
+      es elegir la adecuada seg\xFAn para qu\xE9 usar\xE1s tu computador.  "
+  - Text: "Si programas, juegas o trabajas con muchas ventanas abiertas, m\xE1s RAM
+      suele ser mejor para ti."
+  Goodbye: "Pero si solo navegas o escribes documentos, no necesitas tanta. \xA1Elige
+    la cantidad y tipo seg\xFAn tu necesidad!"

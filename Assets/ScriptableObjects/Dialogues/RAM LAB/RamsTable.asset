@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a40d359cc6ff047408f5c9277c039d4e, type: 3}
+  m_Name: RamsTable
+  m_EditorClassIdentifier: 
+  Name: 
+  Icon: {fileID: 0}
+  Greeting: "Sobre la mesa hay tres m\xF3dulos de memoria RAM, cada uno con caracter\xEDsticas
+    distintas. Observa bien antes de decidir cu\xE1l usar en cada PC."
+  Lines:
+  - Text: "El primer m\xF3dulo es de 4GB a 3200MHz. Es peque\xF1o, pero m\xE1s veloz
+      que el primero. Servir\xE1 para tareas ligeras y relativamente r\xE1pidas."
+  - Text: "El segundo m\xF3dulo es de 16GB y trabaja a 2400MHz. Mucha capacidad,
+      pero su velocidad es la m\xE1s baja entre los tres."
+  - Text: "El tercer m\xF3dulo es de 8GB, pero su velocidad es alta: 3600MHz. Es
+      r\xE1pido para mover datos, aunque tiene menos espacio."
+  - Text: "Estos m\xF3dulos RAM son del tipo DDR4. Significa 'Double Data Rate 4',
+      una tecnolog\xEDa com\xFAn, r\xE1pida y compatible con la mayor\xEDa de placas
+      madre."
+  - Text: "La RAM siempre se instala en ranuras especiales de la placa madre. Si
+      la placa acepta DDR4, estos m\xF3dulos funcionar\xE1n sin problemas en el sistema."
+  - Text: Hoy existen memorias DDR3 y DDR5, pero cada una requiere una placa madre
+      compatible. DDR4 es el equilibrio entre precio, velocidad y compatibilidad.
+  Goodbye: "Ya puedes instalar el m\xF3dulo RAM que prefieras en cada PC. Piensa
+    bien en las necesidades de cada uno antes de elegir."

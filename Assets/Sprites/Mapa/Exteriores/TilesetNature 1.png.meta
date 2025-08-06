@@ -1,0 +1,314 @@
+fileFormatVersion: 2
+guid: bbcb6a760465bd6478bffe2c2be9fdbd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1443233062989903106
+    second: TilesetNature 1_0
+  - first:
+      213: -2351286608656696815
+    second: TilesetNature 1_1
+  - first:
+      213: -1876474130834147435
+    second: TilesetNature 1_2
+  - first:
+      213: 2997102411135416345
+    second: TilesetNature 1_3
+  - first:
+      213: 1156583950273944569
+    second: TilesetNature 1_4
+  - first:
+      213: 8256459185130860847
+    second: TilesetNature 1_5
+  - first:
+      213: -4456910379262873093
+    second: TilesetNature 1_6
+  - first:
+      213: -4862396190778686433
+    second: TilesetNature 1_7
+  - first:
+      213: -3515227475570109336
+    second: TilesetNature 1_8
+  - first:
+      213: -8128389391326804175
+    second: TilesetNature 1_9
+  - first:
+      213: -5104551217137614065
+    second: TilesetNature 1_10
+  - first:
+      213: -4925226923030734929
+    second: TilesetNature 1_11
+  - first:
+      213: 1968773321567812885
+    second: TilesetNature 1_12
+  - first:
+      213: -5655376857737760597
+    second: TilesetNature 1_13
+  - first:
+      213: -3907044263339277221
+    second: TilesetNature 1_14
+  - first:
+      213: -7326078292103685868
+    second: TilesetNature 1_15
+  - first:
+      213: -1612497233381614037
+    second: TilesetNature 1_16
+  - first:
+      213: 7731343709266235074
+    second: TilesetNature 1_17
+  - first:
+      213: -4862715487501103134
+    second: TilesetNature 1_18
+  - first:
+      213: -429926085094771412
+    second: TilesetNature 1_19
+  - first:
+      213: 2107365253811226531
+    second: TilesetNature 1_20
+  - first:
+      213: -3539869122485353233
+    second: TilesetNature 1_21
+  - first:
+      213: -3141873641773411090
+    second: TilesetNature 1_22
+  - first:
+      213: -2658923021999246614
+    second: TilesetNature 1_23
+  - first:
+      213: -6287055134908340323
+    second: TilesetNature 1_24
+  - first:
+      213: -8205205154996725699
+    second: TilesetNature 1_25
+  - first:
+      213: -3832132795108181155
+    second: TilesetNature 1_26
+  - first:
+      213: -8657412212738152539
+    second: TilesetNature 1_27
+  - first:
+      213: -2853900180120377017
+    second: TilesetNature 1_28
+  - first:
+      213: -5300143148736594086
+    second: TilesetNature 1_29
+  - first:
+      213: -977417401381354961
+    second: TilesetNature 1_30
+  - first:
+      213: 3305642971986297413
+    second: TilesetNature 1_31
+  - first:
+      213: -7480345445274631756
+    second: TilesetNature 1_32
+  - first:
+      213: 4424971467586360467
+    second: TilesetNature 1_33
+  - first:
+      213: -2730080936436692749
+    second: TilesetNature 1_34
+  - first:
+      213: -3576960578286718990
+    second: TilesetNature 1_35
+  - first:
+      213: -4668937867975355008
+    second: TilesetNature 1_36
+  - first:
+      213: 2443532327083089063
+    second: TilesetNature 1_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TilesetNature 1_30
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 80
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2201615d048f62f0800000000000000
+      internalID: -977417401381354961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetNature 1_0
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 79
+        width: 16
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bba8f88f26539441aa127185cbbd7ac
+      internalID: -870274329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetNature 1_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69fed4c67d96b5d479ecea7bb4e577f6
+      internalID: 1284637297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6f5efae5a4d8a7b459966f280fd5c81b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TilesetNature 1_0: -870274329
+      TilesetNature 1_1: 1284637297
+      TilesetNature 1_30: -977417401381354961
+      TilesetNature 1_4: -1017148861
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

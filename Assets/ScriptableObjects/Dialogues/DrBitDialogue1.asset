@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a40d359cc6ff047408f5c9277c039d4e, type: 3}
+  m_Name: DrBitDialogue1
+  m_EditorClassIdentifier: 
+  Name: 'Dr. Bit:'
+  Icon: {fileID: -7527145504033472756, guid: de7543a25f7acf04f9da57280a5ca420, type: 3}
+  Greeting: "\xA1Le doy la bienvenida al Departamento de Ingenier\xEDa Inform\xE1tica!
+    Perm\xEDtame presentarme: soy DrBit, el encargado de guiarle en esta aventura
+    educativa."
+  Lines:
+  - Text: "Aqu\xED podr\xE1 experimentar y aprender sobre el funcionamiento interno
+      de los computadores. Este laboratorio virtual es su espacio para descubrir
+      y practicar."
+  - Text: "En este juego enfrentar\xE1 desaf\xEDos reales: ensamblar componentes,
+      optimizar sistemas y analizar c\xF3mo sus decisiones impactan el rendimiento."
+  - Text: "A lo largo de la primera misi\xF3n, le brindar\xE9 consejos y explicaciones.
+      No tema cometer errores: de ellos se aprende, y estoy aqu\xED para ayudarle
+      a entender cada concepto paso a paso."
+  - Text: "La tecnolog\xEDa puede parecer compleja, pero con la gu\xEDa adecuada
+      se vuelve una aventura apasionante. Conf\xEDo en que, con su curiosidad y mi
+      experiencia, lograremos aprender."
+  - Text: "Prep\xE1rese, entonces. En breve comenzaremos nuestro recorrido en el
+      laboratorio."
+  Goodbye: "Por favor, s\xEDgeme hacia el departamento."

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a40d359cc6ff047408f5c9277c039d4e, type: 3}
+  m_Name: LABRAM1 DrBit2
+  m_EditorClassIdentifier: 
+  Name: 'Dr Bit:'
+  Icon: {fileID: -7527145504033472756, guid: de7543a25f7acf04f9da57280a5ca420, type: 3}
+  Greeting: "\xA1Hola! Veo que llegaste puntual al laboratorio. Hoy te guiar\xE9
+    por los secretos de la memoria en los computadores."
+  Lines:
+  - Text: "\xBFVes esas memorias RAM sobre la mesa? No todas son iguales, ni sirven
+      para cualquier tarea. Hoy aprender\xE1s a diferenciarlas y a elegir bien."
+  - Text: "Aqu\xED tenemos tres computadores, cada uno usar\xE1 un tipo distinto
+      de software. Tu desaf\xEDo ser\xE1 decidir qu\xE9 RAM instalar en cada PC."
+  - Text: "Ac\xE9rcate a cada computador y presiona la letra \u201CE\u201D cuando
+      aparezca para analizar el caso. Luego, deber\xE1s seleccionar una RAM para
+      instalar."
+  - Text: "Cuando te toque elegir, f\xEDjate en lo que necesita cada software: \xBFm\xE1s
+      velocidad o m\xE1s capacidad? Recuerda, \xA1no siempre lo m\xE1s grande es
+      mejor!"
+  Goodbye: "\xA1Eso es todo por ahora! Empieza por investigar el entorno, as\xED
+    aprender\xE1s un poco m\xE1s sobre las RAM y su funcionamiento."

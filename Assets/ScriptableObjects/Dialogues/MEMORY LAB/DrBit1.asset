@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a40d359cc6ff047408f5c9277c039d4e, type: 3}
+  m_Name: DrBit1
+  m_EditorClassIdentifier: 
+  Name: 'Dr. Bit:'
+  Icon: {fileID: -7527145504033472756, guid: de7543a25f7acf04f9da57280a5ca420, type: 3}
+  Greeting: "\xBFVes a tu alrededor? Hoy no est\xE1s en una sala com\xFAn\u2026 Est\xE1s
+    dentro de la mism\xEDsima placa madre de un computador."
+  Lines:
+  - Text: "Cada rinc\xF3n de este lugar esconde un componente vital: por all\xE1
+      ver\xE1s ranuras de memoria, m\xE1s all\xE1 buses de datos, interfaces para
+      conexiones externas..."
+  - Text: "Pero aqu\xED no es tan sencillo orientarse\u2026 Este lugar es un verdadero
+      laberinto electr\xF3nico. Solo quienes comprenden la arquitectura interna logran
+      avanzar."
+  - Text: "Tu objetivo en este reto es encontrar el coraz\xF3n del sistema: el procesador,
+      el cerebro que toma las decisiones m\xE1s importantes y coordina la memoria."
+  - Text: "Hay un PC especial sobre el procesador, y no est\xE1 ah\xED por casualidad.
+      Ese PC es tu acceso directo a los misterios de la jerarqu\xEDa de memoria."
+  - Text: "Para llegar hasta \xE9l, deber\xE1s moverte por los circuitos, reconocer
+      los componentes, y no dejarte confundir por los caminos enredados."
+  - Text: "Toma tu tiempo para observar: \xBFves los m\xF3dulos de RAM, los condensadores,
+      las pistas plateadas?"
+  - Text: "Cuando encuentres el procesador, ac\xE9rcate al PC, ese ser\xE1 tu portal
+      a un desaf\xEDo crucial: deber\xE1s gestionar c\xF3mo se almacenan y se procesan
+      los datos en las distintas memorias."
+  - Text: "Solo quienes comprenden bien la funci\xF3n de cada componente pueden optimizar
+      el rendimiento de un computador\u2026 y t\xFA, hoy, tienes la oportunidad de
+      demostrarlo."
+  - Text: "Si alguna vez te pierdes, recuerda: en la arquitectura, como en los laberintos,
+      lo importante es tener claro el destino\u2026 y disfrutar el camino."
+  Goodbye: "\xA1Mucha suerte! Cuando llegues al PC sobre el procesador, presiona
+    E para acceder al desaf\xEDo. Yo estar\xE9 por aqu\xED, observando y listo para
+    ayudarte si lo necesitas."

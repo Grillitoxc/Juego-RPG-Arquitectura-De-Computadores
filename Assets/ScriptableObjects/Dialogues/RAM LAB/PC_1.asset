@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a40d359cc6ff047408f5c9277c039d4e, type: 3}
+  m_Name: PC_1
+  m_EditorClassIdentifier: 
+  Name: 
+  Icon: {fileID: 0}
+  Greeting: "Este computador ser\xE1 utilizado en tareas intensivas de edici\xF3n
+    gr\xE1fica. El software maneja im\xE1genes grandes, muchas capas y efectos complejos."
+  Lines:
+  - Text: "Programas como Photoshop consumen gran cantidad de memoria RAM para mantener
+      abiertos m\xFAltiples archivos y capas simult\xE1neamente."
+  - Text: "Piensa en la RAM como tu mesa de trabajo: a mayor tama\xF1o, m\xE1s herramientas
+      y materiales puedes tener al alcance para trabajar c\xF3modamente."
+  - Text: "La velocidad (MHz) tambi\xE9n importa, pero aqu\xED la prioridad ser\xE1
+      evitar que el software se quede sin espacio. \xBFQu\xE9 m\xF3dulo RAM elegir\xE1s?"
+  Goodbye: "Recuerda: m\xE1s capacidad (GB) permite manejar tareas complejas sin
+    ralentizaci\xF3n. M\xE1s velocidad ayuda a respuestas r\xE1pidas, pero no reemplaza
+    al espacio. Selecciona el m\xF3dulo que creas m\xE1s adecuado en el siguiente
+    panel."

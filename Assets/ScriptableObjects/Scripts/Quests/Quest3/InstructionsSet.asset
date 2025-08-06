@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3e1b2fb67a913949b9d0ee9f5acc47c, type: 3}
+  m_Name: InstructionsSet
+  m_EditorClassIdentifier: 
+  instructions:
+  - text: "La CPU obtiene la siguiente instrucci\xF3n de la memoria, como si tomara
+      una carta cerrada sin leer a\xFAn su contenido. \xBFEn qu\xE9 etapa est\xE1
+      esta acci\xF3n?"
+    correctStage: 0
+    feedbackCorrecto: "\xA1Muy bien! Fetch es exactamente cuando la CPU obtiene la
+      instrucci\xF3n desde memoria."
+    feedbackIncorrecto: "Incorrecto. Esta etapa es Fetch, donde la CPU solo obtiene
+      la instrucci\xF3n desde memoria, a\xFAn sin analizarla."
+  - text: "La CPU analiza una instrucci\xF3n obtenida recientemente para decidir
+      exactamente qu\xE9 operaci\xF3n debe realizar. \xBFCu\xE1l es esta etapa?"
+    correctStage: 1
+    feedbackCorrecto: "\xA1Exacto! Decode es cuando la CPU interpreta la instrucci\xF3n
+      y determina su acci\xF3n."
+    feedbackIncorrecto: "Incorrecto. Esta etapa es Decode, dedicada a entender la
+      instrucci\xF3n antes de ejecutarla."
+  - text: "El procesador suma activamente dos valores almacenados en registros internos,
+      completando as\xED la instrucci\xF3n dada. \xBFQu\xE9 fase es esta?"
+    correctStage: 2
+    feedbackCorrecto: "\xA1Bien! Execute es la etapa en que la CPU realiza efectivamente
+      la operaci\xF3n."
+    feedbackIncorrecto: "Incorrecto. Execute es cuando la CPU lleva a cabo la acci\xF3n
+      solicitada por la instrucci\xF3n."
+  - text: "La CPU debe decidir cu\xE1l ser\xE1 la siguiente instrucci\xF3n a ejecutar
+      tras haber completado la actual. \xBFQu\xE9 etapa del ciclo de instrucci\xF3n
+      ocurre justo despu\xE9s de Execute?"
+    correctStage: 2
+    feedbackCorrecto: "\xA1Correcto! Luego de Execute, el procesador vuelve a la
+      fase Fetch para tomar la siguiente instrucci\xF3n."
+    feedbackIncorrecto: "Incorrecto. Despu\xE9s de Execute, la CPU regresa a Fetch
+      para buscar la siguiente instrucci\xF3n."
+  - text: "La CPU interpreta una instrucci\xF3n que requiere cargar un dato espec\xEDfico
+      desde la memoria principal hacia un registro. \xBFQu\xE9 fase representa esta
+      interpretaci\xF3n de la instrucci\xF3n?"
+    correctStage: 1
+    feedbackCorrecto: "\xA1Muy bien! La interpretaci\xF3n de la instrucci\xF3n ocurre
+      durante Decode"
+    feedbackIncorrecto: "Incorrecto. La interpretaci\xF3n de instrucciones es la
+      esencia de la etapa Decode."
+  - text: "La CPU activa f\xEDsicamente el bus de datos para traer informaci\xF3n
+      desde la memoria principal hacia sus registros internos, cumpliendo as\xED
+      la orden actual. \xBFQu\xE9 etapa describe esta operaci\xF3n?"
+    correctStage: 1
+    feedbackCorrecto: "\xA1Perfecto! El movimiento real de datos es parte de la fase
+      Execute."
+    feedbackIncorrecto: Incorrecto. El transporte activo de datos sucede en la fase
+      Execute.
+  - text: "El procesador detecta una instrucci\xF3n especial que requiere alterar
+      el flujo del programa hacia otra direcci\xF3n en la memoria. \xBFQu\xE9 fase
+      est\xE1 ocurriendo aqu\xED?"
+    correctStage: 1
+    feedbackCorrecto: "\xA1Correcto! Decode permite identificar instrucciones especiales
+      que modifican el flujo del programa."
+    feedbackIncorrecto: Incorrecto. El reconocimiento de instrucciones especiales
+      como saltos se realiza en Decode.
+  - text: "Tras interpretar una instrucci\xF3n, la CPU modifica efectivamente el
+      puntero interno que determina la siguiente instrucci\xF3n que ejecutar\xE1.
+      \xBFQu\xE9 fase describe este ajuste real del flujo del programa?"
+    correctStage: 2
+    feedbackCorrecto: "\xA1Muy bien! La modificaci\xF3n activa del flujo de ejecuci\xF3n
+      ocurre durante Execute."
+    feedbackIncorrecto: "Incorrecto. El cambio activo del flujo de ejecuci\xF3n del
+      programa sucede en Execute."
+  - text: "La CPU decodifica una instrucci\xF3n que indica almacenar el resultado
+      de un c\xE1lculo reciente en la memoria principal. \xBFEn qu\xE9 fase est\xE1
+      ocurriendo este an\xE1lisis previo?"
+    correctStage: 1
+    feedbackCorrecto: "\xA1Exacto! Decode es la fase previa que prepara la operaci\xF3n
+      de almacenamiento."
+    feedbackIncorrecto: "Incorrecto. Esta fase de an\xE1lisis ocurre en Decode, antes
+      del almacenamiento."
+  - text: "La CPU realiza f\xEDsicamente la transferencia de un resultado calculado
+      desde sus registros internos hacia una direcci\xF3n espec\xEDfica en la memoria
+      principal. \xBFQu\xE9 fase del ciclo es esta?"
+    correctStage: 2
+    feedbackCorrecto: "\xA1Muy bien! Esta transferencia activa de datos se realiza
+      en Execute."
+    feedbackIncorrecto: Incorrecto. El acto de transferir datos activamente a la
+      memoria ocurre en Execute.

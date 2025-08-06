@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a40d359cc6ff047408f5c9277c039d4e, type: 3}
+  m_Name: PC_2
+  m_EditorClassIdentifier: 
+  Name: 
+  Icon: {fileID: 0}
+  Greeting: "Este computador funcionar\xE1 como un peque\xF1o servidor de archivos,
+    compartiendo documentos y datos en una red local de la oficina o laboratorio."
+  Lines:
+  - Text: Un servidor ligero no suele manejar cargas intensas ni procesos complejos,
+      pero necesita ser estable y eficiente en el uso de sus recursos.
+  - Text: "En este caso, ni la m\xE1xima capacidad ni la m\xE1xima velocidad de RAM
+      son realmente necesarias. Bastar\xE1 con una configuraci\xF3n equilibrada."
+  - Text: "Imagina que la RAM es como un archivador: para guardar y entregar documentos
+      simples no se necesita algo enorme ni ultra r\xE1pido."
+  Goodbye: "Busca el m\xF3dulo de RAM que ofrezca un balance adecuado. As\xED el
+    servidor funcionar\xE1 sin excesos y sin desperdiciar recursos. Selecciona el
+    m\xF3dulo que creas m\xE1s adecuado en el siguiente panel."

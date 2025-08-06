@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a40d359cc6ff047408f5c9277c039d4e, type: 3}
+  m_Name: IntroDialogue
+  m_EditorClassIdentifier: 
+  Name: 
+  Icon: {fileID: 0}
+  Greeting: "Bienvenido al Departamento de Ingenier\xEDa Inform\xE1tica. \xA1Es tu
+    primer d\xEDa aqu\xED! Parece que DrBit quiere hablar contigo. \xA1Ac\xE9rcate!"
+  Lines:
+  - Text: "\xBFNo sabes qui\xE9n es DrBit? Es nuestro mentor digital. Te guiar\xE1
+      al departamento donde comenzar\xE1 la aventura."
+  - Text: "Para interactuar con \xE9l o cualquier otro personaje, solo debes acercarte.
+      Cuando est\xE9s suficientemente cerca, ver\xE1s aparecer la letra \"E\"."
+  - Text: "Al aparecer la letra \"E\", presiona esa tecla para iniciar una conversaci\xF3n.
+      \xA1F\xE1cil y r\xE1pido! Prueba hacerlo con DrBit."
+  - Text: "Durante los di\xE1logos, la informaci\xF3n aparecer\xE1 en estas cajas.
+      Para avanzar en la conversaci\xF3n, simplemente presiona la barra espaciadora."
+  - Text: "Si necesitas releer alg\xFAn mensaje anterior, t\xF3mate tu tiempo. La
+      informaci\xF3n es clave para resolver los desaf\xEDos en este laboratorio."
+  - Text: "No olvides explorar bien tu entorno. Muchos objetos te dar\xE1n informaci\xF3n
+      \xFAtil. Si te acercas lo suficiente, aparecer\xE1 la letra \"E\"."
+  - Text: "Los computadores, pizarras y paneles interactivos esconden pistas valiosas.
+      Aseg\xFArate de revisarlos todos con la tecla \"E\" de interacci\xF3n."
+  - Text: "Pero por ahora, tu misi\xF3n principal es sencilla: encuentra a DrBit.
+      Escucha atentamente lo que tiene para contarte.  "
+  - Text: "Recuerda: DrBit es tu gu\xEDa, y te indicar\xE1 los primeros pasos. Su
+      ayuda es esencial para tu aprendizaje."
+  Goodbye: "\xA1Bien, ya est\xE1s listo! Camina hacia \xE9l, presiona \"E\", y comienza
+    tu aventura. \xBFPreparado para descubrir los secretos del computador? \xA1Vamos!"

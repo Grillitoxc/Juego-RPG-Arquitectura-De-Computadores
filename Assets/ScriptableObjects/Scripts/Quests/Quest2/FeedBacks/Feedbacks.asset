@@ -1,0 +1,182 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e72c5c31871473148ba1b0d45458e565, type: 3}
+  m_Name: Feedbacks
+  m_EditorClassIdentifier: 
+  feedbacks:
+  - cardName: Resultado de una suma
+    correctMemoryType: 0
+    correctFeedback: "\xA1Correcto! Los registros son como un post\u2011it pegado
+      al procesador: guardan n\xFAmeros diminutos solo el tiempo justo para terminar
+      la operaci\xF3n."
+    wrongDrops:
+    - wrongMemoryType: 1
+      feedbacks:
+      - "Incorrecto: Est\xE1s muy cerca; la cach\xE9 es r\xE1pida, pero suele mover
+        bloques m\xE1s grandes que un simple resultado. Piensa en algo todav\xEDa
+        m\xE1s inmediato."
+    - wrongMemoryType: 2
+      feedbacks:
+      - "Incorrecto: La RAM es espaciosa pero algo lenta para datos que desaparecen
+        en microsegundos. Busca algo m\xE1s \xE1gil."
+    - wrongMemoryType: 3
+      feedbacks:
+      - "Incorrecto: Guardarlo en disco ser\xEDa como anotar un c\xE1lculo r\xE1pido
+        en una libreta y guardarla en el s\xF3tano: tardar\xEDas una eternidad en
+        recuperarlo."
+  - cardName: Variable de un bucle
+    correctMemoryType: 0
+    correctFeedback: "\xA1Correcto! Cambia en cada vuelta, as\xED que vivir en los
+      registros le da la velocidad que necesita."
+    wrongDrops:
+    - wrongMemoryType: 1
+      feedbacks:
+      - "Incorrecto: La cach\xE9 ayuda cuando un dato se reutiliza, pero aqu\xED
+        la variable var\xEDa tanto que no compensa. Intenta algo a\xFAn m\xE1s r\xE1pido."
+    - wrongMemoryType: 2
+      feedbacks:
+      - "Incorrecto: Cada ida y vuelta a la RAM a\xF1adir\xEDa retraso a cada iteraci\xF3n.
+        Hay opciones mejores."
+    - wrongMemoryType: 3
+      feedbacks:
+      - "Incorrecto: Con la latencia del disco el bucle acabar\xEDa antes de que
+        llegara la respuesta."
+  - cardName: Imagen de 8MB
+    correctMemoryType: 2
+    correctFeedback: "\xA1Correcto! La RAM es el escritorio amplio donde puedes desplegar
+      la imagen y trabajar con ella sin problemas."
+    wrongDrops:
+    - wrongMemoryType: 0
+      feedbacks:
+      - 'Incorrecto: Imagina intentar meter una foto completa en un bolsillo diminuto:
+        simplemente no cabe.'
+    - wrongMemoryType: 1
+      feedbacks:
+      - "Incorrecto: Algunas cach\xE9s tienen megas, pero su pol\xEDtica de reemplazo
+        expulsar\xEDa la imagen antes de que la uses."
+    - wrongMemoryType: 3
+      feedbacks:
+      - 'Incorrecto: El disco guarda la copia permanente, pero para editarla primero
+        debes pasarla a la mesa de trabajo (RAM).'
+  - cardName: Video de 3GB
+    correctMemoryType: 2
+    correctFeedback: "\xA1Correcto! El disco es la estanter\xEDa donde guardas pelis
+      enteras; tardas m\xE1s en leerlas, pero cabe todo sin problema."
+    wrongDrops:
+    - wrongMemoryType: 0
+      feedbacks:
+      - 'Incorrecto: Ni de broma caben gigabytes en los registros; son solo unos
+        cuantos bytes.'
+    - wrongMemoryType: 1
+      feedbacks:
+      - "Incorrecto: Con un archivo tan grande, la cach\xE9 se llenar\xEDa y vaciar\xEDa
+        sin parar; no es pr\xE1ctica aqu\xED."
+    - wrongMemoryType: 2
+      feedbacks:
+      - "Incorrecto: La RAM puede mostrar trozos mientras reproduces, pero el v\xEDdeo
+        completo seguir\xEDa siendo demasiado grande para quedarse ah\xED a la vez."
+  - cardName: Buffer de entrada del teclado
+    correctMemoryType: 2
+    correctFeedback: "\xA1Correcto! La RAM puede almacenar unas cuantas teclas sin
+      que notes retardo y vaciarlas enseguida."
+    wrongDrops:
+    - wrongMemoryType: 0
+      feedbacks:
+      - "Incorrecto: Los registros son demasiado peque\xF1os; necesitar\xEDas varios
+        solo para unas cuantas teclas."
+    - wrongMemoryType: 1
+      feedbacks:
+      - "Incorrecto: Su recambio r\xE1pido no encaja con las pulsaciones que van
+        llegando a ritmo humano."
+    - wrongMemoryType: 3
+      feedbacks:
+      - "Incorrecto: Si cada tecla fuese al disco, sentir\xEDas un lag enorme al
+        escribir."
+  - cardName: Historial de comandos recientes
+    correctMemoryType: 2
+    correctFeedback: "\xA1Correcto! La RAM guarda la lista completa mientras trabajas,
+      lista para que la revises al instante."
+    wrongDrops:
+    - wrongMemoryType: 0
+      feedbacks:
+      - "Incorrecto: Solo cabr\xEDa un par de caracteres antes de llenarse."
+    - wrongMemoryType: 1
+      feedbacks:
+      - "Incorrecto: Mantiene lo m\xE1s usado, pero un historial entero necesita
+        algo m\xE1s espacioso."
+    - wrongMemoryType: 3
+      feedbacks:
+      - "Incorrecto: Solo se guarda aqu\xED al cerrar la sesi\xF3n; usarlo en vivo
+        ser\xEDa lento."
+  - cardName: "Hoja de c\xE1lculo en uso"
+    correctMemoryType: 2
+    correctFeedback: "\xA1Correcto! La RAM te permite saltar de celda en celda sin
+      notar pausas."
+    wrongDrops:
+    - wrongMemoryType: 0
+      feedbacks:
+      - 'Incorrecto: Unas pocas celdas tal vez, pero no una hoja entera.'
+    - wrongMemoryType: 1
+      feedbacks:
+      - "Incorrecto: Ayuda a acelerar partes peque\xF1as, pero el archivo completo
+        excede su capacidad."
+    - wrongMemoryType: 3
+      feedbacks:
+      - "Incorrecto: Trabajar\xEDas a paso de tortuga leyendo y escribiendo en disco
+        continuamente."
+  - cardName: "Cach\xE9 del navegador web"
+    correctMemoryType: 3
+    correctFeedback: "\xA1Correcto! El navegador escribe en disco para que al volver
+      la p\xE1gina cargue en un suspiro."
+    wrongDrops:
+    - wrongMemoryType: 0
+      feedbacks:
+      - "Incorrecto: Los registros no guardan p\xE1ginas web; son demasiado diminutos."
+    - wrongMemoryType: 1
+      feedbacks:
+      - "Incorrecto: Nombre parecido, funci\xF3n distinta; esta cach\xE9 vive dentro
+        del procesador, no en el navegador."
+    - wrongMemoryType: 2
+      feedbacks:
+      - "Incorrecto: Algunos trozos pasan por aqu\xED, pero la cach\xE9 se conserva
+        en otro lugar m\xE1s permanente."
+  - cardName: "Estado de la pila de ejecuci\xF3n"
+    correctMemoryType: 0
+    correctFeedback: "\xA1Correcto! Aqu\xED van los datos que la CPU necesita al
+      milisegundo para saber qu\xE9 instrucci\xF3n sigue."
+    wrongDrops:
+    - wrongMemoryType: 1
+      feedbacks:
+      - "Incorrecto: Buena para datos recurrentes, pero el flujo inmediato requiere
+        acceso a\xFAn m\xE1s veloz."
+    - wrongMemoryType: 2
+      feedbacks:
+      - "Incorrecto: Cuando la pila crece mucho se derrama aqu\xED, pero el estado
+        cr\xEDtico vive en otro lado."
+    - wrongMemoryType: 3
+      feedbacks:
+      - "Incorrecto: Solo aparece en volcados o hibernaci\xF3n, nunca durante la
+        ejecuci\xF3n normal."
+  - cardName: "Copia de seguridad autom\xE1tica"
+    correctMemoryType: 3
+    correctFeedback: "\xA1Correcto! El disco (o la nube) ofrece el espacio y la permanencia
+      que necesita tu copia de seguridad."
+    wrongDrops:
+    - wrongMemoryType: 0
+      feedbacks:
+      - "Incorrecto: Un backup no cabe en estos bolsillos diminutos y vol\xE1tiles."
+    - wrongMemoryType: 1
+      feedbacks:
+      - "Incorrecto: Se vaciar\xEDa al poco tiempo; adi\xF3s respaldo."
+    - wrongMemoryType: 2
+      feedbacks:
+      - "Incorrecto: Muy r\xE1pida, pero un corte de luz y tu copia se esfuma."

@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a40d359cc6ff047408f5c9277c039d4e, type: 3}
+  m_Name: MemoryPcDialogue
+  m_EditorClassIdentifier: 
+  Name: 
+  Icon: {fileID: 0}
+  Greeting: "\xA1Alerta en el sistema! Justo a tiempo, aprendiz, tu ayuda es fundamental."
+  Lines:
+  - Text: "El procesador est\xE1 recibiendo una avalancha de datos y tareas que deben
+      ser gestionadas correctamente para evitar que el sistema colapse o se vuelva
+      lento."
+  - Text: "Cada tipo de dato tiene su propio destino ideal dentro del computador:
+      no es lo mismo guardar un peque\xF1o c\xE1lculo r\xE1pido que almacenar un
+      archivo gigante o mantener disponible una imagen que se va a editar."
+  - Text: "Aqu\xED, en el coraz\xF3n de la placa madre, es donde se decide a qu\xE9
+      nivel de memoria va cada cosa: registros, cach\xE9, RAM o almacenamiento secundario."
+  - Text: "Tu misi\xF3n es cr\xEDtica: deber\xE1s analizar cada tarea o dato que
+      llega y decidir en qu\xE9 nivel de memoria debe ser colocado para que el sistema
+      funcione de forma eficiente."
+  - Text: "\xBFPor qu\xE9 es tan importante esto? Porque si colocas un dato en un
+      nivel demasiado lento, el procesador se detendr\xE1 esperando\u2026 pero si
+      usas un nivel peque\xF1o para un dato enorme, \xA1podr\xEDas saturarlo!"
+  - Text: "Mira con atenci\xF3n: los registros son rapid\xEDsimos pero diminutos,
+      ideales para resultados de operaciones inmediatas. La cach\xE9 es un puente
+      veloz para datos usados constantemente."
+  - Text: La RAM almacena programas y archivos abiertos, mientras que el almacenamiento
+      secundario guarda todo lo que no necesita acceso inmediato.
+  - Text: "Debes arrastrar cada ficha de dato a la memoria m\xE1s adecuada seg\xFAn
+      su tama\xF1o, frecuencia de uso y urgencia de acceso."
+  - Text: "Si aciertas, el sistema correr\xE1 como un rayo. Si te equivocas, aprender\xE1s
+      de inmediato gracias a mis comentarios, y podr\xE1s intentarlo de nuevo. \xA1Aqu\xED,
+      el error es parte del aprendizaje!"
+  - Text: "Recuerda: Datos peque\xF1os y temporales: registros. Datos de uso frecuente
+      o inmediato: cach\xE9. Programas y archivos abiertos: RAM. Archivos grandes,
+      backups y documentos almacenados: almacenamiento secundario."
+  - Text: "Si alguna tarea te parece dudosa, piensa: \xBFqu\xE9 pasar\xEDa si la
+      pongo en un lugar equivocado? \xBFSe ralentiza el sistema? \xBFSe queda sin
+      espacio?"
+  - Text: "Esta misi\xF3n pondr\xE1 a prueba tu comprensi\xF3n de la jerarqu\xEDa
+      de memoria y c\xF3mo optimizar el rendimiento de un computador real."
+  Goodbye: "Cuando est\xE9s preparado, comienza el desaf\xEDo de arrastrar y soltar.
+    \xA1Haz que los datos fluyan a la velocidad de la luz!"

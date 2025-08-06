@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a40d359cc6ff047408f5c9277c039d4e, type: 3}
+  m_Name: PC_3
+  m_EditorClassIdentifier: 
+  Name: 
+  Icon: {fileID: 0}
+  Greeting: "Este computador ser\xE1 usado para videojuegos competitivos, donde la
+    velocidad de respuesta y los tiempos de carga son clave para el rendimiento."
+  Lines:
+  - Text: "En juegos en l\xEDnea, milisegundos pueden hacer la diferencia entre ganar
+      o perder. La memoria RAM juega un papel esencial en la rapidez del sistema."
+  - Text: "Aqu\xED, la velocidad de la RAM (MHz) cobra especial relevancia. Procesar
+      y mover datos r\xE1pido es vital para evitar retrasos y ca\xEDdas de FPS."
+  - Text: "Imagina que la RAM es como la pista de carreras de los datos. Una pista
+      m\xE1s r\xE1pida permite a los autos (datos) llegar antes a la meta (CPU)."
+  Goodbye: "Aunque la capacidad de RAM tambi\xE9n ayuda, en este caso la prioridad
+    es la velocidad para que el juego fluya y reaccione sin demoras. Selecciona el
+    m\xF3dulo que creas m\xE1s adecuado en el siguiente panel."

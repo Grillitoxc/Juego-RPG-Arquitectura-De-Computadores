@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Tilemap_Floor
+    uniqueID: 1007430083
+    locked: 0
+  - name: Limit
+    uniqueID: 1842729515
+    locked: 0
+  - name: Tilemap_Decoration
+    uniqueID: 3936229063
+    locked: 0
+  - name: Character
+    uniqueID: 2842955407
+    locked: 0
+  - name: UI
+    uniqueID: 712352459
+    locked: 0
+  - name: imageui
+    uniqueID: 4237475679
+    locked: 0
+  m_RenderingLayers:
+  - Default
